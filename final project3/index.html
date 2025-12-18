@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Final project</title>
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+
+
+  <!-- FONT AWESOME (Working Paw Icon) -->
+  <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+        integrity="sha512-AEg2V4O7APcaY1eTXRwYh1leChX2NDSSSXuQZnIcXtNCmieYw0eCQpZK0s8AjtKoaVHgMHqYjgJv1EKc8Fv4sw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+       
+      <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+   <nav class="navbar navbar-expand-lg" style="background:rgb(250, 200, 2);">
+  <div class="container">
+
+    <a class="navbar-brand d-flex align-items-center text-white" href="#">
+
+      <img src="image/dogpaw.jpg" width="40" height="40" class="me-2">
+      <div class="d-flex flex-column lh-1">
+        <span class="fw-bold">COMPANY LOGO</span>
+        <small>Lorem Ipsum available</small>
+      </div>
+    </a>
+
+  
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- CENTER NAV LINKS + RIGHT SEARCH -->
+    <div class="collapse navbar-collapse" id="navMenu">
+
+      <!-- CENTER LINKS -->
+      <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link text-white fw-semibold" href="#">Home</a></li>
+        <li class="nav-item"><a class="nav-link text-white fw-semibold" href="#">About</a></li>
+        <li class="nav-item"><a class="nav-link text-white fw-semibold" href="#">Service</a></li>
+        <li class="nav-item"><a class="nav-link text-white fw-semibold" href="#">Contact</a></li>
+      </ul>
+
+      <!-- RIGHT SEARCH -->
+      <form class="d-flex">
+        <input class="form-control" type="search" placeholder="Search..">
+        <button class="btn" type="submit" style="background:#00c4cc;">
+          <i class="bi bi-search text-white"></i>
+        </button>
+      </form>
+
+    </div>
+  </div>
+</nav>
+<!---->
+
+
+<section class="py-4 py-md-5 tamil position-relative overflow-hidden">
+
+  <div class="container py-md-5 py-3">
+    <div class="row align-items-start">
+
+      <!-- LEFT CONTENT -->
+      <div class="col-md-6 text-white">
+
+        <h1 class="fw-bold display-5">
+          First I wanted to be <br> a veterinarian
+        </h1>
+
+        <p class="mt-3">
+          Lorem Ipsum available but the majority have suffered alteration
+          in some form, by injected humour randomised words.
+        </p>
+
+        <div class="mt-4 d-flex gap-3 flex-wrap">
+          <button class="btn btn-info text-white px-4">Contact Us</button>
+          <button class="btn btn-outline-light px-4">Our Service</button>
+        </div>
+
+        <!-- MOBILE DOG (as background in a small block) - no absolute positioning -->
+        <div class="d-md-none w-100 mt-3"
+             style="
+               height:220px;
+               background-image: url('image/dog.jpg');
+               background-repeat: no-repeat;
+               background-position: center bottom;
+               background-size: contain;
+               opacity: .95;
+             ">
+        </div>
+
+      </div>
+
+      <!-- Desktop Dog Image -->
+      <div class="col-md-6 d-none d-md-flex justify-content-end">
+        <img src="image/dog.jpg" class="img-fluid" style="max-width:380px;">
+      </div>
+
+    </div>
+  </div>
+
+</section>
+
+<!--second page-->
+
+<section class=" position-relative overflow-hidden second  d-flex d-lg-block align-items-center">
+
+  <!-- 🔹 MOBILE BACKGROUND IMAGE -->
+  <img 
+    src="image/dog2.jpg"
+    class="d-lg-none position-absolute top-0 start-0 w-100 h-100 "
+    style="object-fit: cover;"
+    alt="Dog">
+
+  <div class="container position-relative">
+    <div class="row align-items-center">
+
+      <!-- TEXT CONTENT -->
+      <div class="col-lg-6 text-center text-lg-start py-5">
+
+        <h1 class="fw-bold">
+          As a veterinarian and <br> lover of animals.
+        </h1>
+
+        <p class="mt-3">
+          Lorem Ipsum available but the majority suffered alteration
+          in some form, by humour randomised words.
+        </p>
+
+        <button class="btn btn-warning px-4 py-2">
+          Our Service
+        </button>
+
+      </div>
+
+      <!-- DESKTOP IMAGE -->
+      <div class="col-lg-6 d-none d-lg-flex justify-content-center">
+        <img src="image/dog2.jpg" class="img-fluid rounded" alt="Dog">
+      </div>
+
+    </div>
+  </div>
+
+</section>
+<!--third page-->
+<section class="third">
+
+   <div class="container text-center align-items-center justify-content-center">
+        <h1 class="text-white display-5 fw-bold">Title Here</h1>
+        <h3 class="  text-white"> Lorem Ipsum available,but the majority have<br>suffered alternation in some form.</h3>
+    </div>
+
+    
+    <div class="container mt-5 ">
+        <div class="row text-center ">
+
+            <div class="col-md-4 mb-4 ">
+                 
+                <div class=" mt-3">
+  
+                  <div class="card mx-auto w-100" style="width:280px">
+                    <img class="card-img-top" src="image/docdog1.jpg" alt="Card image">
+                   
+                  </div>
+
+                    <div class="card-body text-white fw-bold ">
+                      <h2 class="card-title mt-3">veterinarian</h2>
+                      <p class="card-text mt-2">Lorem lpsum available,but<br>the majority have a suffered<br> alteration in some</br></p>
+                     
+                   </div>
+              </div>
+            </div>
+
+           
+            <div class="col-md-4 mb-6 text-white ">
+                <div class=" mt-3">
+  
+                   <div class="card mx-auto w-100" style="width:280px">
+                       <img class="card-img-top" src="image/docdog2.jpg" alt="Card image" >
+                     
+                   </div>
+
+                   <div class="card-body text-white fw-bold">
+                           <h2 class="card-title mt-3">Vaccination Care</h2>
+                          <p class="card-text mt-2">Lorem lpsum available,but<br>the majority have a suffered<br> alteration in some</br></p>
+                           
+                     </div>
+                 </div>
+            </div>
+ 
+
+
+           <div class="col-md-4 mb-6 text-white ">
+                <div class=" mt-3">
+  
+                    <div class="card mx-auto w-100" style="width:280px">
+                       <img class="card-img-top" src="image/docdog3.jpg" alt="Card image" >
+                        
+                   </div>
+                      <div class="card-body card-text fw-bold">
+                           <h2 class="card-title mt-3">Dental care</h2>
+                           <p class="card-text mt-2">Lorem lpsum available,but<br>the majority have a suffered<br> alteration in some</br></p>
+                        
+                         </div>
+                 </div>
+
+            </div>
+    </div>
+
+</section>
+
+<!--fourth-->
+
+  <section class="position-relative overflow-hidden second d-flex d-lg-block align-items-center fourth">
+
+  <!-- 🔹 MOBILE BACKGROUND IMAGE -->
+  <img 
+    src="image/dog2.jpg"
+    class="d-lg-none position-absolute top-0 start-0 w-100 h-100"
+    style="object-fit: cover;"
+    alt="Dog">
+
+  <div class="container position-relative">
+    <div class="row align-items-center  gx-lg-5">
+
+      <!-- 🔹 DESKTOP IMAGE (LEFT SIDE) -->
+      <div class="col-lg-6 d-none d-lg-flex justify-content-center order-lg-1">
+        <img src="image/dog2.jpg" class="img-fluid rounded" alt="Dog">
+      </div>
+
+      <!-- 🔹 TEXT CONTENT (RIGHT SIDE) -->
+      <div class="col-lg-6 text-center text-lg-start py-5 order-lg-2" >
+     
+        <h1 class="fw-bold">
+          As a veterinarian and <br> lover of animals.
+        </h1>
+
+        <p class="mt-3">
+          Lorem Ipsum available but the majority suffered alteration
+          in some form, by humour randomised words.
+        </p>
+
+        <button class="btn btn-warning px-4 py-2">
+          Our Service
+        </button>
+
+      </div>
+
+    </div>
+  </div>
+
+</section>
+
+<!--fifth-->
+<section class="fifth">
+
+   <div class="container text-center align-items-center justify-content-center">
+        <h1 class="text-white display-5 fw-bold">Title Here</h1>
+        <h3 class="  text-white"> Lorem Ipsum available,but the majority have<br>suffered alternation in some form.</h3>
+    </div>
+
+    
+    <div class="container mt-5 ">
+        <div class="row text-center ">
+
+            <div class="col-md-4 mb-4 ">
+                 
+                <div class=" mt-3">
+  
+                  <div class="card mx-auto w-100" style="width:280px">
+                    <img class="card-img-top" src="image/dog1.jpg" alt="Card image">
+                   
+                  </div>
+
+                    <div class="card-body text-white  display-5">
+                     <p class="mt-3" >
+                       <span class="old-price me-4 text-decoration-line-through  ">$50</span>
+                      <span class="new-price ">$30</span>
+                     </p>
+                     <button class="btn btn-info text-white px-4 py-3 rounded-pill">Buy Now</button>
+                     
+                     
+                   </div>
+              </div>
+            </div>
+
+           
+            <div class="col-md-4 mb-6 text-white ">
+                <div class=" mt-3">
+  
+                   <div class="card mx-auto w-100" style="width:280px">
+                       <img class="card-img-top" src="image/dog2 (1).jpg" alt="Card image" >
+                     
+                   </div>
+
+                   <div class="card-body text-white  display-5">
+                    
+                      <p class="mt-3" >
+                        <span class="old-price me-4 text-decoration-line-through  ">$40</span>
+                      <span class="new-price ">$25</span>
+                     </p>
+                     <button class="btn btn-info text-white px-4 py-3 rounded-pill">Buy Now</button>
+                     
+                     </div>
+                 </div>
+            </div>
+ 
+
+
+           <div class="col-md-4 mb-6 text-white ">
+                <div class=" mt-3">
+  
+                    <div class="card mx-auto w-100" style="width:280px">
+                       <img class="card-img-top" src="image/dog3.jpg" alt="Card image" >
+                        
+                   </div>
+                      <div class="card-body card-text  display-5">
+                        
+                        <p class="mt-3 " >
+                       <span class="old-price me-4 text-decoration-line-through ">$45</span>
+                      <span class="new-price ">&20</span>
+                     </p>
+                     <button class="btn btn-info text-white px-4 py-3 rounded-pill">Buy Now</button>
+                     
+                         </div>
+                 </div>
+
+            </div>
+    </div>
+
+</section>
+
+<!--sixth-->
+<section class="sixth">
+
+   <div class="container text-center align-items-center justify-content-center">
+        <h1 class="text-dark display-5 fw-bold">The Vetcare team</h1>
+        <h3 class="  text-dark"> Lorem Ipsum available,but the majority have<br>suffered alternation in some form.</h3>
+    </div>
+
+    
+    <div class="container mt-5 ">
+        <div class="row text-center ">
+
+            <div class="col-md-4 mb-4 ">
+                 
+                <div class=" mt-3">
+  
+                  <div class="card mx-auto w-100" style="width:280px">
+                    <img class="card-img-top" src="image/doctor1.jpg" alt="Card image">
+                   
+                  </div>
+
+                    <div class="card-body text-dark  ">
+                      <h2 class="card-title mt-3 fw-bold">Jennifer Mullen</h2>
+                      <p class="card-text mt-2">VETERINARY</p>
+                           <div class="social-icons">
+                                <a href="#" class="social-icon">
+                                       <i class="bi bi-instagram"></i>
+                                 </a>
+                                <a href="#" class="social-icon">
+                                       <i class="bi bi-facebook"></i>
+                                 </a>
+                                 <a href="#" class="social-icon">
+                                     <i class="bi bi-twitter"></i>
+                                 </a>
+                                 <a href="#" class="social-icon">
+                                   <i class="bi bi-whatsapp"></i>
+                                  </a>
+                             </div>
+
+                     
+                   </div>
+              </div>
+            </div>
+
+           
+            <div class="col-md-4 mb-6 text-white ">
+                <div class=" mt-3">
+  
+                   <div class="card mx-auto w-100" style="width:280px">
+                       <img class="card-img-top" src="image/doctor2.jpg" alt="Card image" >
+                     
+                   </div>
+
+                   <div class="card-body text-dark ">
+                           <h2 class="card-title mt-3 fw-bold">Sheeren collins</h2>
+                          <p class="card-text mt-2">ADMINISTRATION</p>
+                           <div class="social-icons">
+                                <a href="#" class="social-icon">
+                                       <i class="bi bi-instagram"></i>
+                                 </a>
+                                <a href="#" class="social-icon">
+                                       <i class="bi bi-facebook"></i>
+                                 </a>
+                                 <a href="#" class="social-icon">
+                                     <i class="bi bi-twitter"></i>
+                                 </a>
+                                 <a href="#" class="social-icon">
+                                   <i class="bi bi-whatsapp"></i>
+                                  </a>
+                             </div>
+                           
+                     </div>
+                 </div>
+            </div>
+ 
+
+
+           <div class="col-md-4 mb-6 text-white ">
+                <div class=" mt-3">
+  
+                    <div class="card mx-auto w-100" style="width:280px">
+                       <img class="card-img-top" src="image/doctor3.jpg" alt="Card image" >
+                        
+                   </div>
+                      <div class="card-body text-dark">
+                           <h2 class="card-title mt-3 fw-bold">Jennifer Mallu</h2>
+                           <p class="card-text mt-2">VETERINARY</br></p>
+                            <div class="social-icons">
+                                <a href="#" class="social-icon">
+                                       <i class="bi bi-instagram"></i>
+                                 </a>
+                                <a href="#" class="social-icon">
+                                       <i class="bi bi-facebook"></i>
+                                 </a>
+                                 <a href="#" class="social-icon">
+                                     <i class="bi bi-twitter"></i>
+                                 </a>
+                                 <a href="#" class="social-icon">
+                                   <i class="bi bi-whatsapp"></i>
+                                  </a>
+                             </div>
+                        
+                         </div>
+                 </div>
+
+            </div>
+    </div>
+
+</section>
+<!--seventh-->
+<section class="seven">
+
+
+   
+
+
+
+  <div class="container vh-100 d-flex align-items-center">
+    <div class="row text-center gy-4 w-100">
+
+      
+      <div class="col-12 col-md-4">
+       <i class="fa-solid fa-syringe stat-icon text-white"></i>
+        <h3 class="text-white mt-3">+34793</h3>
+        <h5 class="mt-2 text-white">Happy Clients</h5>
+        
+      </div>
+
+      
+      <div class="col-12 col-md-4">
+      <i class="fa-solid fa-stethoscope stat-icon text-white"></i>
+        <h3 class="text-white mt-3">+45382</h3>
+        <h5 class="mt-2 text-white">Department</h5>
+        
+      </div>
+
+      
+      <div class="col-12 col-md-4">
+      <i class="bi bi-heart-pulse stat-icon text-lg-start text-white"></i>
+        <h3 class="text-white mt-3">+54762</h3>
+        <h5 class="mt-2 text-white">Vaccinations</h5>
+        
+      </div>
+
+    </div>
+  </div>
+
+</div>
+</section>
+
+<!--eight-->
+<section class="eight">
+
+      <div class="container text-center align-items-center justify-content-center">
+        <h1 class="text-dark display-5 fw-bold">Recent Posts</h1>
+        <h3 class="  text-dark"> Lorem Ipsum available,but the majority have<br>suffered alternation in some form.</h3>
+    </div>
+
+    
+    <div class="container mt-5 ">
+        <div class="row text-center ">
+
+            <div class="col-md-4 mb-4 ">
+                 
+                <div class=" mt-3">
+  
+                  <div class="card mx-auto w-100" style="width:280px">
+                    <img class="card-img-top" src="image/docdog1.jpg" alt="Card image">
+
+                     <div class="card-body  text-lg-start">
+                      <h2 class="card-title fw-bold mt-3">As a veterinarian and<br> lover of animal</h2>
+                      <h5 class="text-info">FEBUARY 09,2020</h5>
+                      <p class="card-text mt-2">Lorem ipsum available,but the majo<br> rity have suffered alternation in some<br>words which look.</p>
+                      <a class="text-info text-decoration-none" href="#"> Read More+</a>
+                   </div>
+                   
+                  </div>
+
+                   
+              </div>
+            </div>
+
+           
+            <div class="col-md-4 mb-6 text-white ">
+                <div class=" mt-3">
+  
+                   <div class="card mx-auto w-100" style="width:280px">
+                       <img class="card-img-top" src="image/docdog2.jpg" alt="Card image" >
+                     
+
+                         <div class="card-body text-lg-start ">
+                      <h2 class="card-title fw-bold mt-3">As a veterinarian and<br> lover of animal</h2>
+                      <h5 class="text-info">FEBUARY 09,2020</h5>
+                      <p class="card-text mt-2">Lorem ipsum available,but the majo<br> rity have suffered alternation in some<br>words which look.</p>
+                      <a class="text-info text-decoration-none" href="#"> Read More+</a>
+                   </div>
+                   </div>
+
+                  
+                 </div>
+            </div>
+ 
+
+
+           <div class="col-md-4 mb-6 text-white ">
+                <div class=" mt-3">
+  
+                    <div class="card mx-auto w-100" style="width:280px">
+                       <img class="card-img-top" src="image/docdog3.jpg" alt="Card image" >
+                            
+                        <div class="card-body  text-lg-start">
+                      <h2 class="card-title fw-bold mt-3">As a veterinarian and<br> lover of animal</h2>
+                      <h5 class="text-info">FEBUARY 09,2020</h5>
+                      <p class="card-text mt-2">Lorem ipsum available,but the majo<br> rity have suffered alternation in some<br>words which look.</p>
+                      <a class="text-info text-decoration-none" href="#"> Read More+</a>
+                   </div>
+                   </div>
+                     
+                 </div>
+
+            </div>
+    </div>
+
+</section>
+
+<!--nineth-->
+<section class="nineth text-white d-flex align-items-center ">
+
+<footer class="container-fluid px-5 ">
+  <div class="row ">
+
+    <!-- About Section -->
+    <div class="col-md-3">
+      <h4 class="fw-bold">About</h4>
+      <ul class="list-unstyled">
+        <li>History</li>
+        <li>Our Team</li>
+        <li>Brand Guidelines</li>
+        <li>Terms & Condition</li>
+        <li>Privacy Policy</li>
+      </ul>
+    </div>
+
+    <!-- Services Section -->
+    <div class="col-md-3">
+      <h4 class="fw-bold">Services</h4>
+      <ul class="list-unstyled">
+        <li>How to Order</li>
+        <li>Our Product</li>
+        <li>Order Status</li>
+        <li>Promo</li>
+        <li>Payment Method</li>
+      </ul>
+    </div>
+
+    <!-- Newsletter Section -->
+    <div class="col-md-6">
+      <h4 class="fw-bold">Title Here</h4>
+      <p>Lorem Ipsum available, but the majority</p>
+
+      <!-- Input Group -->
+       <div class="col-md-7">
+          <div class="input-group mb-3 ">
+           <input type="email" class="form-control form-control-lg  bg-warning border-0">
+          <button class="btn btn-info btn-lg border-0" type="button"><i class="bi bi-send"></i></button>
+           </div>
+       </div>
+      
+
+      <!-- Social Icons (Text Based) -->
+      <div class="d-flex gap-2 ">
+         <div class="social-icons ">
+                                <a href="#" class="social-icon">
+                                       <i class="bi bi-instagram"></i>
+                                 </a>
+                                <a href="#" class="social-icon">
+                                       <i class="bi bi-facebook"></i>
+                                 </a>
+                                 <a href="#" class="social-icon">
+                                     <i class="bi bi-twitter"></i>
+                                 </a>
+                                 <a href="#" class="social-icon text-white">
+                                   <i class="bi bi-whatsapp "></i>
+                                  </a>
+                             </div>
+      </div>
+    </div>
+
+  </div>
+</footer>
+
+
+
+</section>
+
+
+
+ 
+
+  
+
+
+
+
+      
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+</body>
+</html>
